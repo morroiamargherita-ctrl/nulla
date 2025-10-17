@@ -1,0 +1,40 @@
+2025-10-17 17:21:15,954 - INFO - Avvio del client...
+2025-10-17 17:21:15,982 - INFO - Connessione in corso...
+2025-10-17 17:21:15,982 - INFO - Connecting to 149.154.167.51:443/TcpFull...
+2025-10-17 17:21:17,201 - INFO - Connection to 149.154.167.51:443/TcpFull complete!
+2025-10-17 17:21:21,773 - INFO - Phone migrated to 4
+2025-10-17 17:21:21,851 - INFO - Reconnecting to new data center 4
+2025-10-17 17:21:21,951 - INFO - Disconnecting from 149.154.167.51:443/TcpFull...
+2025-10-17 17:21:21,951 - INFO - Disconnection from 149.154.167.51:443/TcpFull complete!
+2025-10-17 17:21:21,951 - INFO - Connecting to 149.154.167.91:443/TcpFull...
+2025-10-17 17:21:23,217 - INFO - Connection to 149.154.167.91:443/TcpFull complete!
+2025-10-17 17:21:33,355 - INFO - Plugin caricati e bot connesso correttamente
+2025-10-17 17:24:17,217 - INFO - Got difference for channel 3187798939 updates
+2025-10-17 17:25:52,049 - INFO - Got difference for channel 2097159221 updates
+2025-10-17 17:25:56,389 - INFO - Got difference for channel 3187798939 updates
+2025-10-17 17:26:47,886 - INFO - Got difference for account updates
+2025-10-17 17:27:21,079 - INFO - Got difference for channel 2507610954 updates
+2025-10-17 17:27:23,783 - INFO - Got difference for channel 3187798939 updates
+2025-10-17 17:27:27,308 - INFO - Got difference for channel 3187798939 updates
+2025-10-17 17:27:52,968 - INFO - Got difference for channel 2097159221 updates
+2025-10-17 17:28:25,559 - INFO - Got difference for channel 3187798939 updates
+2025-10-17 17:28:36,038 - INFO - Got difference for channel 2507610954 updates
+2025-10-17 17:28:56,731 - INFO - Got difference for channel 2507610954 updates
+2025-10-17 17:29:13,615 - INFO - Got difference for channel 2097159221 updates
+2025-10-17 17:29:23,147 - INFO - Got difference for channel 2461811355 updates
+2025-10-17 17:30:02,556 - INFO - Got difference for channel 3108628851 updates
+2025-10-17 17:30:17,985 - INFO - Got difference for account updates
+2025-10-17 17:30:18,475 - INFO - Got difference for channel 2997613766 updates
+2025-10-17 17:30:32,851 - INFO - Got difference for channel 3187798939 updates
+2025-10-17 17:30:34,282 - INFO - Got difference for channel 2097159221 updates
+2025-10-17 17:30:39,458 - INFO - Got difference for channel 3187798939 updates
+2025-10-17 17:30:39,520 - INFO - Got difference for channel 1971294278 updates
+2025-10-17 17:30:51,749 - INFO - Got difference for channel 3187798939 updates
+2025-10-17 17:31:00,482 - INFO - Disconnecting from 149.154.167.91:443/TcpFull...
+2025-10-17 17:31:00,482 - INFO - Disconnection from 149.154.167.91:443/TcpFull complete!
+2025-10-17 17:31:00,485 - INFO - Stop manuale alle 2025-10-17 17:31:00.485760
+2025-10-17 17:31:02,808 - INFO - Avvio del client...
+2025-10-17 17:31:02,808 - INFO - Connessione in corso...
+2025-10-17 17:31:02,808 - INFO - Connecting to 149.154.167.91:443/TcpFull...
+2025-10-17 17:31:02,862 - INFO - Connection to 149.154.167.91:443/TcpFull complete!
+2025-10-17 17:31:03,584 - INFO - Plugin caricati e bot connesso correttamente
